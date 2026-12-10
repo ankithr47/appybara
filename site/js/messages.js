@@ -143,9 +143,9 @@ window.LETTER = {
   finalButton: "One last little thing... ♡",
 
   ending: {
-    title: "In case you ever forget, you are so incredibly loved.",
+    title: "In case you ever forget, Anky will always love you.",
     subtitle:
       "I'm sorry for the times I've made you feel otherwise. Thank you for being you. I love you, and I want to do better for you.",
-    again: "Read my little letter again",
+    again: "Read my letter again",
   },
 };
