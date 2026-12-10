@@ -1,0 +1,20 @@
+# Original full-size photos (may contain location/camera metadata). Never publish.
+photos-source/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node (not used, but just in case)
+node_modules/
+
+# Secrets
+.env
+.env.*
